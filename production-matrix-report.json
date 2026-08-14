@@ -1,0 +1,620 @@
+{
+  "created_at": "2026-08-14T03:08:48.811289Z",
+  "checkpoint_count": 360,
+  "signature_count": 29,
+  "inspect_all": true,
+  "passed": 29,
+  "failed": 0,
+  "cases": [
+    {
+      "signature": "09e15d1ff3360fa2",
+      "checkpoint": "city1/arrival/cnn/city1-arrival-cnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "city1-arrival-cnn-city1-arrival-cnn-cv-fold-01-becaab3c8d8c",
+      "identity": {
+        "scene": "city1",
+        "target": "arrival",
+        "model_family": "cnn",
+        "suite_name": "city1-arrival-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.1920928955078125e-06,
+        "max_rel_error": 5.588783590772499e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "22c6c3dbbdbc73f7",
+      "checkpoint": "rigid_ground/peak/transformer/rigid-ground-peak-transformer-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-peak-transformer-rigid-ground-peak-transformer-cv-fold-01-b8595dd9f04e",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "peak",
+        "model_family": "transformer",
+        "suite_name": "rigid-ground-peak-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.430511474609375e-06,
+        "max_rel_error": 3.2302843899306434e-07,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "314acb5b1810394f",
+      "checkpoint": "terrain1/peak/cnn/terrain1-peak-cnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "terrain1-peak-cnn-terrain1-peak-cnn-cv-fold-01-9d67956e5bd6",
+      "identity": {
+        "scene": "terrain1",
+        "target": "peak",
+        "model_family": "cnn",
+        "suite_name": "terrain1-peak-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "a0ecb9dd7ec028cf46988bb47a536ecd128c92c274fb9471773bc52f69667766"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 2.086162567138672e-07,
+        "max_rel_error": 8.158947724194115e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "367c675d58d69733",
+      "checkpoint": "terrain2/peak/dnn/terrain2-peak-dnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-peak-dnn-terrain2-peak-dnn-cv-fold-01-0705f725d3d5",
+      "identity": {
+        "scene": "terrain2",
+        "target": "peak",
+        "model_family": "dnn",
+        "suite_name": "terrain2-peak-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 9.5367431640625e-07,
+        "max_rel_error": 6.430695510265239e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "39772cb0262fcb32",
+      "checkpoint": "terrain2/peak/transformer/terrain2-peak-transformer-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-peak-transformer-terrain2-peak-transformer-cv-fold-01-10b5b026d874",
+      "identity": {
+        "scene": "terrain2",
+        "target": "peak",
+        "model_family": "transformer",
+        "suite_name": "terrain2-peak-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 9.5367431640625e-07,
+        "max_rel_error": 8.351050484605494e-07,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "4192f4260ee3be22",
+      "checkpoint": "city1/arrival/rnn/city1-arrival-rnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "city1-arrival-rnn-city1-arrival-rnn-cv-fold-01-2616d0f7a796",
+      "identity": {
+        "scene": "city1",
+        "target": "arrival",
+        "model_family": "rnn",
+        "suite_name": "city1-arrival-rnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 8.869171142578125e-05,
+        "max_rel_error": 0.0023499898779299217,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "4254ad7268075e46",
+      "checkpoint": "terrain1/impulse/cnn/terrain1-impulse-cnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "terrain1-impulse-cnn-terrain1-impulse-cnn-cv-fold-01-f04683379c0e",
+      "identity": {
+        "scene": "terrain1",
+        "target": "impulse",
+        "model_family": "cnn",
+        "suite_name": "terrain1-impulse-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "a0ecb9dd7ec028cf46988bb47a536ecd128c92c274fb9471773bc52f69667766"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 4.76837158203125e-07,
+        "max_rel_error": 4.865440170290406e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "583c039eb93adfe1",
+      "checkpoint": "rigid_ground/impulse/dnn/rigid-ground-impulse-dnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-impulse-dnn-rigid-ground-impulse-dnn-cv-fold-01-8cee23bcbee5",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "impulse",
+        "model_family": "dnn",
+        "suite_name": "rigid-ground-impulse-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 9.5367431640625e-07,
+        "max_rel_error": 8.865315031185961e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "58b010531246848c",
+      "checkpoint": "city1/peak/transformer/city1-peak-transformer-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "city1-peak-transformer-city1-peak-transformer-cv-fold-01-6527fd707e20",
+      "identity": {
+        "scene": "city1",
+        "target": "peak",
+        "model_family": "transformer",
+        "suite_name": "city1-peak-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 4.76837158203125e-07,
+        "max_rel_error": 4.399895502481816e-07,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "5da0efa0bf23fb78",
+      "checkpoint": "city3/impulse/dnn/city3-impulse-dnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "city3-impulse-dnn-city3-impulse-dnn-cv-fold-01-5a2033d10cd0",
+      "identity": {
+        "scene": "city3",
+        "target": "impulse",
+        "model_family": "dnn",
+        "suite_name": "city3-impulse-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "0b0ce3593733d38186ca017ebc148934b0854f6f8eb05f95f1bca0c90fe2c5f8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 3.5762786865234375e-07,
+        "max_rel_error": 2.7600886761289866e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "5eb19c72c2a3b7dc",
+      "checkpoint": "rigid_ground/impulse/cnn/rigid-ground-impulse-cnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-impulse-cnn-rigid-ground-impulse-cnn-cv-fold-01-f72568c744ff",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "impulse",
+        "model_family": "cnn",
+        "suite_name": "rigid-ground-impulse-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 5.21540641784668e-07,
+        "max_rel_error": 1.3187997829255557e-05,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "638dc4dbd364314e",
+      "checkpoint": "terrain1/arrival/cnn/terrain1-arrival-cnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "terrain1-arrival-cnn-terrain1-arrival-cnn-cv-fold-01-cd023db40c3b",
+      "identity": {
+        "scene": "terrain1",
+        "target": "arrival",
+        "model_family": "cnn",
+        "suite_name": "terrain1-arrival-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "a0ecb9dd7ec028cf46988bb47a536ecd128c92c274fb9471773bc52f69667766"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 7.152557373046875e-07,
+        "max_rel_error": 3.802852519675008e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "63a47ec72fc24def",
+      "checkpoint": "city3/peak/dnn/city3-peak-dnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "city3-peak-dnn-city3-peak-dnn-cv-fold-01-6df1d157be6a",
+      "identity": {
+        "scene": "city3",
+        "target": "peak",
+        "model_family": "dnn",
+        "suite_name": "city3-peak-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "0b0ce3593733d38186ca017ebc148934b0854f6f8eb05f95f1bca0c90fe2c5f8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.430511474609375e-06,
+        "max_rel_error": 3.735895593174917e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "6ade42d8abd9bc9d",
+      "checkpoint": "city1/peak/dnn/city1-peak-dnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "city1-peak-dnn-city1-peak-dnn-cv-fold-01-63eba4fe4390",
+      "identity": {
+        "scene": "city1",
+        "target": "peak",
+        "model_family": "dnn",
+        "suite_name": "city1-peak-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.1920928955078125e-06,
+        "max_rel_error": 1.1864101932567291e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "6e22f7dee1303a35",
+      "checkpoint": "terrain2/impulse/transformer/terrain2-impulse-transformer-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-impulse-transformer-terrain2-impulse-transformer-cv-fold-01-00022323707e",
+      "identity": {
+        "scene": "terrain2",
+        "target": "impulse",
+        "model_family": "transformer",
+        "suite_name": "terrain2-impulse-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.2516975402832031e-06,
+        "max_rel_error": 1.33854742172342e-05,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "70cc336c8f706191",
+      "checkpoint": "city1/impulse/transformer/city1-impulse-transformer-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "city1-impulse-transformer-city1-impulse-transformer-cv-fold-01-ef218a294df1",
+      "identity": {
+        "scene": "city1",
+        "target": "impulse",
+        "model_family": "transformer",
+        "suite_name": "city1-impulse-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 5.960464477539062e-07,
+        "max_rel_error": 5.803484721746122e-07,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "9627fd3d8a58821c",
+      "checkpoint": "terrain2/arrival/transformer/terrain2-arrival-transformer-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-arrival-transformer-terrain2-arrival-transformer-cv-fold-01-69ec7190bed3",
+      "identity": {
+        "scene": "terrain2",
+        "target": "arrival",
+        "model_family": "transformer",
+        "suite_name": "terrain2-arrival-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 2.0265579223632812e-06,
+        "max_rel_error": 1.0619387132412759e-05,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "9efc970180dcda2e",
+      "checkpoint": "city1/arrival/dnn/city1-arrival-dnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "city1-arrival-dnn-city1-arrival-dnn-cv-fold-01-8c848c29e0d4",
+      "identity": {
+        "scene": "city1",
+        "target": "arrival",
+        "model_family": "dnn",
+        "suite_name": "city1-arrival-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.9073486328125e-06,
+        "max_rel_error": 8.078187157863529e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "a822781baf8ba4af",
+      "checkpoint": "rigid_ground/arrival/dnn/rigid-ground-arrival-dnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-arrival-dnn-rigid-ground-arrival-dnn-cv-fold-01-f39d2bfdf2b2",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "arrival",
+        "model_family": "dnn",
+        "suite_name": "rigid-ground-arrival-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 2.384185791015625e-06,
+        "max_rel_error": 5.43822398481104e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "b8162aa00b506131",
+      "checkpoint": "rigid_ground/impulse/transformer/rigid-ground-impulse-transformer-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-impulse-transformer-rigid-ground-impulse-transformer-cv-fold-01-da618f9bb22f",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "impulse",
+        "model_family": "transformer",
+        "suite_name": "rigid-ground-impulse-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 4.76837158203125e-07,
+        "max_rel_error": 6.238932393888758e-07,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "c03242ac97c071db",
+      "checkpoint": "city1/arrival/transformer/city1-arrival-transformer-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "city1-arrival-transformer-city1-arrival-transformer-cv-fold-01-3b6c7f5912b4",
+      "identity": {
+        "scene": "city1",
+        "target": "arrival",
+        "model_family": "transformer",
+        "suite_name": "city1-arrival-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 1.430511474609375e-06,
+        "max_rel_error": 4.035890908792498e-06,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "d0f5fddb09efc876",
+      "checkpoint": "rigid_ground/arrival/cnn/rigid-ground-arrival-cnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-arrival-cnn-rigid-ground-arrival-cnn-cv-fold-01-9242b3a47673",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "arrival",
+        "model_family": "cnn",
+        "suite_name": "rigid-ground-arrival-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 9.5367431640625e-07,
+        "max_rel_error": 5.5622452415955715e-05,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "da1e46ddf473d88d",
+      "checkpoint": "city1/impulse/cnn/city1-impulse-cnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "city1-impulse-cnn-city1-impulse-cnn-cv-fold-01-af0c3941e39e",
+      "identity": {
+        "scene": "city1",
+        "target": "impulse",
+        "model_family": "cnn",
+        "suite_name": "city1-impulse-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 4.76837158203125e-07,
+        "max_rel_error": 3.2798971907594247e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "df168eb7b44857be",
+      "checkpoint": "terrain2/arrival/dnn/terrain2-arrival-dnn-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-arrival-dnn-terrain2-arrival-dnn-cv-fold-01-69ac93f48016",
+      "identity": {
+        "scene": "terrain2",
+        "target": "arrival",
+        "model_family": "dnn",
+        "suite_name": "terrain2-arrival-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 2.384185791015625e-06,
+        "max_rel_error": 2.6588183945172926e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "e12a2f15b0ff0971",
+      "checkpoint": "rigid_ground/peak/cnn/rigid-ground-peak-cnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-peak-cnn-rigid-ground-peak-cnn-cv-fold-01-60c8d5746890",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "peak",
+        "model_family": "cnn",
+        "suite_name": "rigid-ground-peak-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 8.344650268554688e-07,
+        "max_rel_error": 7.196658093417051e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "e7b443edea5c5344",
+      "checkpoint": "city1/impulse/dnn/city1-impulse-dnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "city1-impulse-dnn-city1-impulse-dnn-cv-fold-01-01a98ff22abc",
+      "identity": {
+        "scene": "city1",
+        "target": "impulse",
+        "model_family": "dnn",
+        "suite_name": "city1-impulse-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 4.76837158203125e-07,
+        "max_rel_error": 1.1310515499364914e-06,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "f4d1034be9e07fe0",
+      "checkpoint": "city1/peak/cnn/city1-peak-cnn-cv/peak/fold-01/checkpoint_best.pt",
+      "artifact": "city1-peak-cnn-city1-peak-cnn-cv-fold-01-8e0fe5ec2a4c",
+      "identity": {
+        "scene": "city1",
+        "target": "peak",
+        "model_family": "cnn",
+        "suite_name": "city1-peak-cnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "840864d3ad23473799be3d13f2101006e952b14b3bc6d2adb55f913ad943ca19"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 7.152557373046875e-07,
+        "max_rel_error": 5.603975146146067e-07,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "f86cd1e8911b00f7",
+      "checkpoint": "terrain2/impulse/dnn/terrain2-impulse-dnn-cv/impulse/fold-01/checkpoint_best.pt",
+      "artifact": "terrain2-impulse-dnn-terrain2-impulse-dnn-cv-fold-01-c2aea3a11bc1",
+      "identity": {
+        "scene": "terrain2",
+        "target": "impulse",
+        "model_family": "dnn",
+        "suite_name": "terrain2-impulse-dnn-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "653017f4fabfcac6c899579a65f8f10c141605f970e3bf224fbd19481e5d5bd8"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 3.5762786865234375e-07,
+        "max_rel_error": 1.2071291322078005e-05,
+        "atol": 1e-05,
+        "rtol": 1e-05
+      },
+      "status": "pass"
+    },
+    {
+      "signature": "f88ae5555086b1eb",
+      "checkpoint": "rigid_ground/arrival/transformer/rigid-ground-arrival-transformer-cv/arrival/fold-01/checkpoint_best.pt",
+      "artifact": "rigid_ground-arrival-transformer-rigid-ground-arrival-transformer-cv-fold-01-b8989840743d",
+      "identity": {
+        "scene": "rigid_ground",
+        "target": "arrival",
+        "model_family": "transformer",
+        "suite_name": "rigid-ground-arrival-transformer-cv",
+        "fold_index": 1,
+        "dataset_fingerprint": "6643d3a3388e64e69379a4935cf2929d730940081f619e57b13f0ea5510495f1"
+      },
+      "validation": {
+        "status": "pass",
+        "max_abs_error": 2.86102294921875e-06,
+        "max_rel_error": 4.70278002703671e-06,
+        "atol": 0.0001,
+        "rtol": 0.0001
+      },
+      "status": "pass"
+    }
+  ],
+  "errors": []
+}
